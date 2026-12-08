@@ -3,7 +3,7 @@
   <context confirmationNeeded="false" hide="false" name="Default">
     <contextParameter comment="" name="cnx_snowflake_account" prompt="cnx_snowflake_account?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_goMF0OfzEfGiX5Aaf51uAA"/>
     <contextParameter comment="" name="cnx_snowflake_database" prompt="cnx_snowflake_database?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_goMF0efzEfGiX5Aaf51uAA"/>
-    <contextParameter comment="" name="cnx_snowflake_dbSchema" prompt="cnx_snowflake_dbSchema?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_goMF0ufzEfGiX5Aaf51uAA"/>
+    <contextParameter comment="" name="cnx_snowflake_dbSchema_bronze" prompt="cnx_snowflake_dbSchema_bronze?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_goMF0ufzEfGiX5Aaf51uAA"/>
     <contextParameter comment="" name="cnx_snowflake_jdbcParameters" prompt="cnx_snowflake_jdbcParameters?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_goMF0-fzEfGiX5Aaf51uAA"/>
     <contextParameter comment="" name="cnx_snowflake_userId" prompt="cnx_snowflake_userId?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_goMF1OfzEfGiX5Aaf51uAA"/>
     <contextParameter comment="" name="cnx_snowflake_warehouse" prompt="cnx_snowflake_warehouse?" promptNeeded="false" repositoryContextId="_efALwOfzEfGiX5Aaf51uAA" type="id_String" value="" internalId="_goMF1efzEfGiX5Aaf51uAA"/>
@@ -140,7 +140,7 @@
     <elementParameter field="TEXT" name="configuration.snowflakeAuth.oauthUsername" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="configuration.snowflakeAuth.scope" value="&quot;&quot;" show="false"/>
     <elementParameter field="TEXT" name="configuration.warehouse" value="context.cnx_snowflake_warehouse"/>
-    <elementParameter field="TEXT" name="configuration.dbSchema" value="context.cnx_snowflake_dbSchema"/>
+    <elementParameter field="TEXT" name="configuration.dbSchema" value="context.cnx_snowflake_dbSchema_bronze"/>
     <elementParameter field="TEXT" name="configuration.database" value="context.cnx_snowflake_database"/>
     <elementParameter field="CHECK" name="configuration.shareConnection" value="false"/>
     <elementParameter field="CHECK" name="configuration.autoCommit" value="true"/>
@@ -659,7 +659,7 @@
     <elementParameter field="COLOR" name="SUBJOB_COLOR" value="0;93;185"/>
   </subjob>
   <subjob>
-    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true" show="false"/>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true"/>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
     <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="0;93;185"/>
     <elementParameter field="COLOR" name="SUBJOB_COLOR" value="0;93;185"/>
@@ -670,7 +670,7 @@
     <elementParameter field="COLOR" name="SUBJOB_COLOR" value="0;93;185"/>
   </subjob>
   <subjob>
-    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true" show="false"/>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true"/>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPostjob_1" show="false"/>
     <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="0;93;185"/>
     <elementParameter field="COLOR" name="SUBJOB_COLOR" value="0;93;185"/>

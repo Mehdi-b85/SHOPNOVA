@@ -11,7 +11,7 @@
       "name" : "cnx_snowflake_database"
     }, {
       "id" : "_efTGs-fzEfGiX5Aaf51uAA",
-      "name" : "cnx_snowflake_dbSchema"
+      "name" : "cnx_snowflake_dbSchema_bronze"
     }, {
       "id" : "_efTGtOfzEfGiX5Aaf51uAA",
       "name" : "cnx_snowflake_jdbcParameters"
