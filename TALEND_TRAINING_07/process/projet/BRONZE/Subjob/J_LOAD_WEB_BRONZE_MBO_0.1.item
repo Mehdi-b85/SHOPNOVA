@@ -329,19 +329,19 @@
       <elementValue elementRef="NODECHECK" value="false" id="18"/>
       <elementValue elementRef="ISARRAY" value="false" id="19"/>
       <elementValue elementRef="SCHEMA_COLUMN" value="produit_id" id="20"/>
-      <elementValue elementRef="QUERY" value="&quot;/produit_id&quot;" id="21"/>
+      <elementValue elementRef="QUERY" value="&quot;produit_id&quot;" id="21"/>
       <elementValue elementRef="NODECHECK" value="false" id="22"/>
       <elementValue elementRef="ISARRAY" value="false" id="23"/>
       <elementValue elementRef="SCHEMA_COLUMN" value="quantite" id="24"/>
-      <elementValue elementRef="QUERY" value="&quot;/quantite&quot;" id="25"/>
+      <elementValue elementRef="QUERY" value="&quot;quantite&quot;" id="25"/>
       <elementValue elementRef="NODECHECK" value="false" id="26"/>
       <elementValue elementRef="ISARRAY" value="false" id="27"/>
       <elementValue elementRef="SCHEMA_COLUMN" value="prix_unitaire" id="28"/>
-      <elementValue elementRef="QUERY" value="&quot;/prix_unitaire&quot;" id="29"/>
+      <elementValue elementRef="QUERY" value="&quot;prix_unitaire&quot;" id="29"/>
       <elementValue elementRef="NODECHECK" value="false" id="30"/>
       <elementValue elementRef="ISARRAY" value="false" id="31"/>
       <elementValue elementRef="SCHEMA_COLUMN" value="remise_pct" id="32"/>
-      <elementValue elementRef="QUERY" value="&quot;/remise_pct&quot;" id="33"/>
+      <elementValue elementRef="QUERY" value="&quot;remise_pct&quot;" id="33"/>
       <elementValue elementRef="NODECHECK" value="false" id="34"/>
       <elementValue elementRef="ISARRAY" value="false" id="35"/>
     </elementParameter>
