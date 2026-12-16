@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_Jfq6QPOoEfG7bZzPa536Kg" name="couts_logistiques" dataPackage="_Jfq6QfOoEfG7bZzPa536Kg" Server="Localhost 127.0.0.1" FilePath="C:/Talend_file/Input_file/complementaires/couts_logistiques.csv" Format="WINDOWS" Encoding="UTF-8" FieldSeparatorValue="&quot;;&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_Jfq6QfOoEfG7bZzPa536Kg" name="default" dataManager="_Jfq6QPOoEfG7bZzPa536Kg">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_Jfq6QvOoEfG7bZzPa536Kg" id="_BJmnMPOoEfG7bZzPa536Kg" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Jfq6Q_OoEfG7bZzPa536Kg" label="produit_id" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Jfq6RPOoEfG7bZzPa536Kg" label="trimestre" length="7" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Jfq6RfOoEfG7bZzPa536Kg" label="cout_logistique_unitaire" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

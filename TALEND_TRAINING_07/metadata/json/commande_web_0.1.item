@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendJSON="http://www.talend.org/json" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendJSON:JSONFileConnection xmi:id="_2-yMUPVEEfG7bZzPa536Kg" name="commande_web" dataPackage="_2-yMW_VEEfG7bZzPa536Kg" JSONFilePath="C:/Talend_file/Input_file/web/commandes_web_202603.json" Encoding="UTF-8" readbyMode="JSONPATH">
+    <schema xmi:id="_2-yMUfVEEfG7bZzPa536Kg" LimitBoucle="50" AbsoluteXPathQuery="$.lignes[*]" flag="ROOT">
+      <schemaTargets xmi:id="_2-yMUvVEEfG7bZzPa536Kg" RelativeXPathQuery="$.commande_id" TagName="commande_id"/>
+      <schemaTargets xmi:id="_2-yMU_VEEfG7bZzPa536Kg" RelativeXPathQuery="$.date_commande" TagName="date_commande"/>
+      <schemaTargets xmi:id="_2-yMVPVEEfG7bZzPa536Kg" RelativeXPathQuery="$.client_id" TagName="client_id"/>
+      <schemaTargets xmi:id="_2-yMVfVEEfG7bZzPa536Kg" RelativeXPathQuery="$.canal" TagName="canal"/>
+      <schemaTargets xmi:id="_2-yMVvVEEfG7bZzPa536Kg" RelativeXPathQuery="$.statut" TagName="statut"/>
+      <schemaTargets xmi:id="_2-yMV_VEEfG7bZzPa536Kg" RelativeXPathQuery="produit_id" TagName="produit_id"/>
+      <schemaTargets xmi:id="_2-yMWPVEEfG7bZzPa536Kg" RelativeXPathQuery="quantite" TagName="quantite"/>
+      <schemaTargets xmi:id="_2-yMWfVEEfG7bZzPa536Kg" RelativeXPathQuery="prix_unitaire" TagName="prix_unitaire"/>
+      <schemaTargets xmi:id="_2-yMWvVEEfG7bZzPa536Kg" RelativeXPathQuery="remise_pct" TagName="remise_pct"/>
+    </schema>
+  </TalendJSON:JSONFileConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_2-yMW_VEEfG7bZzPa536Kg" name="default" dataManager="_2-yMUPVEEfG7bZzPa536Kg">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_2-yMXPVEEfG7bZzPa536Kg" id="_CMtSwPVEEfG7bZzPa536Kg" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_2-yMXfVEEfG7bZzPa536Kg" label="commande_id" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_2-yMXvVEEfG7bZzPa536Kg" label="date_commande" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_2-yMX_VEEfG7bZzPa536Kg" label="client_id" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_2-yMYPVEEfG7bZzPa536Kg" label="canal" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_2-yMYfVEEfG7bZzPa536Kg" label="statut" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_2-yMYvVEEfG7bZzPa536Kg" label="produit_id" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_2-yMY_VEEfG7bZzPa536Kg" label="quantite" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_2-yMZPVEEfG7bZzPa536Kg" label="prix_unitaire" length="-1" precision="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_2-yMZfVEEfG7bZzPa536Kg" label="remise_pct" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

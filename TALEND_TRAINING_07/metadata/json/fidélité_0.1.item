@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendJSON="http://www.talend.org/json" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendJSON:JSONFileConnection xmi:id="_5KYCAPjlEfG0N7qlPuRqUw" name="fidélité" dataPackage="_5KYCCPjlEfG0N7qlPuRqUw" JSONFilePath="C:/Talend_file/Input_file/complementaires/evenements_fidelite.json" Encoding="UTF-8" readbyMode="JSONPATH">
+    <schema xmi:id="_5KYCAfjlEfG0N7qlPuRqUw" LimitBoucle="50" AbsoluteXPathQuery="$">
+      <schemaTargets xmi:id="_5KYCAvjlEfG0N7qlPuRqUw" RelativeXPathQuery="event_id" TagName="event_id"/>
+      <schemaTargets xmi:id="_5KYCA_jlEfG0N7qlPuRqUw" RelativeXPathQuery="client_id" TagName="client_id"/>
+      <schemaTargets xmi:id="_5KYCBPjlEfG0N7qlPuRqUw" RelativeXPathQuery="type" TagName="type"/>
+      <schemaTargets xmi:id="_5KYCBfjlEfG0N7qlPuRqUw" RelativeXPathQuery="date" TagName="date"/>
+      <schemaTargets xmi:id="_5KYCBvjlEfG0N7qlPuRqUw" RelativeXPathQuery="points" TagName="points"/>
+      <schemaTargets xmi:id="_5KYCB_jlEfG0N7qlPuRqUw" RelativeXPathQuery="ticket_id" TagName="ticket_id"/>
+    </schema>
+  </TalendJSON:JSONFileConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_5KYCCPjlEfG0N7qlPuRqUw" name="default" dataManager="_5KYCAPjlEfG0N7qlPuRqUw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_5KYCCfjlEfG0N7qlPuRqUw" id="_lzpd4PjlEfG0N7qlPuRqUw" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_5KYCCvjlEfG0N7qlPuRqUw" label="event_id" length="-1" precision="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_5KYCC_jlEfG0N7qlPuRqUw" label="client_id" length="-1" precision="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_5KYCDPjlEfG0N7qlPuRqUw" label="type" length="-1" precision="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_5KYCDfjlEfG0N7qlPuRqUw" label="date" length="-1" precision="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_5KYCDvjlEfG0N7qlPuRqUw" label="points" length="-1" precision="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_5KYCD_jlEfG0N7qlPuRqUw" label="ticket_id" length="-1" precision="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

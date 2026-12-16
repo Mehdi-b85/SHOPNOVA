@@ -12,12 +12,12 @@
   <orgomg.cwm.resource.record:RecordFile xmi:id="_AFG4YfNoEfG7bZzPa536Kg" name="default" dataManager="_AFG4YPNoEfG7bZzPa536Kg">
     <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_AFG4YvNoEfG7bZzPa536Kg" id="_lN17APNnEfG7bZzPa536Kg" label="metadata">
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AFG4Y_NoEfG7bZzPa536Kg" label="produit_id" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
-      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AFG4ZPNoEfG7bZzPa536Kg" label="libelle" length="30" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
-      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AFG4ZfNoEfG7bZzPa536Kg" label="categorie" length="7" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
-      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AFG4ZvNoEfG7bZzPa536Kg" label="sous_categorie" length="18" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
-      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AFG4Z_NoEfG7bZzPa536Kg" label="marque" length="13" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
-      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AFG4aPNoEfG7bZzPa536Kg" label="prix_catalogue" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
-      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AFG4afNoEfG7bZzPa536Kg" label="cout_unitaire" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AFG4ZPNoEfG7bZzPa536Kg" label="libelle" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AFG4ZfNoEfG7bZzPa536Kg" label="categorie" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AFG4ZvNoEfG7bZzPa536Kg" label="sous_categorie" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AFG4Z_NoEfG7bZzPa536Kg" label="marque" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AFG4aPNoEfG7bZzPa536Kg" label="prix_catalogue" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AFG4afNoEfG7bZzPa536Kg" label="cout_unitaire" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
     </ownedElement>
   </orgomg.cwm.resource.record:RecordFile>
 </xmi:XMI>
