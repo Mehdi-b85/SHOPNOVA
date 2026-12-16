@@ -388,7 +388,7 @@
         <mapperTableEntries name="prix" expression="Double.valueOf(row3.prix_unitaire.replace(&quot;,&quot;, &quot;.&quot;) ) " type="id_Double"/>
         <mapperTableEntries name="brut" expression="Var.qte * Var.prix " type="id_Double"/>
         <mapperTableEntries name="pct" expression="Var.brut * Var.remise / 100 " type="id_Double"/>
-        <mapperTableEntries name="motant_brut_rms_ht" expression="Var.brut - Var.remise​ " type="id_Double"/>
+        <mapperTableEntries name="motant_brut_rms_ht" expression="Var.brut - Var.pct " type="id_Double"/>
       </varTables>
       <outputTables sizeState="INTERMEDIATE" name="SortieValide" expressionFilter="Var.qte >0" activateExpressionFilter="true" columnNameFilter="">
         <mapperTableEntries name="canal" expression="&quot;magasin&quot;" type="id_String" nullable="true"/>
@@ -608,7 +608,7 @@
     <elementParameter field="TEXT" name="configuration.dataSet.dataStore.database" value="&quot;TALEND_TRAINING&quot;" show="false"/>
     <elementParameter field="CHECK" name="configuration.dataSet.dataStore.shareConnection" value="false" show="false"/>
     <elementParameter field="TACOKIT_VALUE_SELECTION" name="configuration.dataSet.tableName" value="&quot;VENTES&quot;"/>
-    <elementParameter field="CLOSED_LIST" name="configuration.snowflakeOutputCommonConfig.tableAction" value="CREATE_IF_NOT_EXISTS"/>
+    <elementParameter field="CLOSED_LIST" name="configuration.snowflakeOutputCommonConfig.tableAction" value="DROP_IF_EXISTS_AND_CREATE"/>
     <elementParameter field="CLOSED_LIST" name="configuration.snowflakeOutputCommonConfig.dataAction" value="UPSERT"/>
     <elementParameter field="COLUMN_LIST" name="configuration.snowflakeOutputCommonConfig.upsertKeyColumn" value="ticket_id" show="false"/>
     <elementParameter field="CHECK" name="configuration.dieOnError" value="false"/>

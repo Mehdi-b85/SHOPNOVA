@@ -367,8 +367,9 @@
       <varTables sizeState="INTERMEDIATE" name="Var">
         <mapperTableEntries name="prix" expression="Double.valueOf(row3.prix_unitaire)" type="id_Double"/>
         <mapperTableEntries name="qte" expression="Long.valueOf(row3.quantite)" type="id_Long"/>
+        <mapperTableEntries name="remise" expression="StringHandling.LEN(row3.remise_pct) > 0 ? Double.valueOf(row3.remise_pct) : 0.0" type="id_Double"/>
         <mapperTableEntries name="brut" expression="Var.prix*Var.qte " type="id_Double"/>
-        <mapperTableEntries name="rem" expression="Var.brut * Var.rem / 100 " type="id_Double"/>
+        <mapperTableEntries name="rem" expression="Var.brut * Var.remise / 100 " type="id_Double"/>
         <mapperTableEntries name="ht" expression="Var.brut - Var.rem " type="id_Double"/>
       </varTables>
       <outputTables sizeState="INTERMEDIATE" name="SortieValide" expressionFilter="&quot;payée&quot;.equals(row3.statut)" activateExpressionFilter="true" columnNameFilter="">
@@ -383,7 +384,7 @@
         <mapperTableEntries name="produit_id" expression="Long.valueOf(row3.produit_id) " type="id_Long" nullable="true"/>
         <mapperTableEntries name="quantite" expression="Var.qte " type="id_Long" nullable="true"/>
         <mapperTableEntries name="prix_unitaire" expression="Var.prix " type="id_Double" nullable="true"/>
-        <mapperTableEntries name="remise_pct" expression="StringHandling.LEN(row3.remise_pct) > 0 ? Double.valueOf(row3.remise_pct) : 0.0" type="id_Double" nullable="true"/>
+        <mapperTableEntries name="remise_pct" expression="Var.remise " type="id_Double" nullable="true"/>
         <mapperTableEntries name="montant_brut" expression="Var.brut " type="id_Double" nullable="true"/>
         <mapperTableEntries name="montant_remise" expression="Var.rem " type="id_Double" nullable="true"/>
         <mapperTableEntries name="montant_ht" expression="Var.ht " type="id_Double"/>

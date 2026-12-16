@@ -340,7 +340,7 @@
       <column comment="" key="true" length="-1" name="trimestre" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="date_debut" nullable="true" pattern="&quot;yyyy-M-d&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="date_fin" nullable="true" pattern="&quot;yyyy-M-d&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="-1" name="cout_logistique" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="cout_logistique" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_Double" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="fichier_source" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="80" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="maj_le" nullable="true" pattern="&quot;yyyy-MM-dd HH:mm:ss&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
     </metadata>
@@ -364,14 +364,14 @@
         <mapperTableEntries name="trimestre" expression="row3.trimestre" type="id_String" nullable="true"/>
         <mapperTableEntries name="date_debut" expression="Var.debut " type="id_Date" nullable="true"/>
         <mapperTableEntries name="date_fin" expression="TalendDate.getLastDayOfMonth(TalendDate.addDate(Var.debut, 2, &quot;MM&quot;)) " type="id_Date" nullable="true"/>
-        <mapperTableEntries name="cout_logistique" expression="row3.cout_logistique_unitaire " type="id_String" nullable="true"/>
+        <mapperTableEntries name="cout_logistique" expression="Double.valueOf(row3.cout_logistique_unitaire.replace(&quot;,&quot;,&quot;.&quot;))" type="id_Double" nullable="true"/>
         <mapperTableEntries name="fichier_source" expression="row3.fichier_source" type="id_String" nullable="true"/>
         <mapperTableEntries name="maj_le" expression="TalendDate.getCurrentDate() " type="id_Date" nullable="true"/>
       </outputTables>
       <outputTables sizeState="INTERMEDIATE" name="REJET" expressionFilter="false" activateExpressionFilter="true">
         <mapperTableEntries name="produit_id" expression="row3.produit_id " type="id_String" nullable="true"/>
         <mapperTableEntries name="trimestre" expression="row3.trimestre " type="id_String" nullable="true"/>
-        <mapperTableEntries name="cout_logistique_unitaire" expression="row3.cout_logistique_unitaire " type="id_String" nullable="true"/>
+        <mapperTableEntries name="cout_logistique_unitaire" expression="row3.cout_logistique_unitaire" type="id_String" nullable="true"/>
         <mapperTableEntries name="fichier_source" expression="row3.fichier_source " type="id_String" nullable="true"/>
         <mapperTableEntries name="charger_le" expression="row3.charger_le " type="id_Date" nullable="true"/>
         <mapperTableEntries name="execution_id" expression="row3.execution_id " type="id_Long" nullable="true"/>
@@ -431,7 +431,7 @@
       <column comment="" key="true" length="-1" name="trimestre" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="date_debut" nullable="true" pattern="&quot;yyyy-M-d&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="date_fin" nullable="true" pattern="&quot;yyyy-M-d&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="-1" name="cout_logistique" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="cout_logistique" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_Double" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="fichier_source" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="80" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="maj_le" nullable="true" pattern="&quot;yyyy-MM-dd HH:mm:ss&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
     </metadata>
@@ -440,7 +440,7 @@
       <column comment="" key="true" length="-1" name="trimestre" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="date_debut" nullable="true" pattern="&quot;yyyy-M-d&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="date_fin" nullable="true" pattern="&quot;yyyy-M-d&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="-1" name="cout_logistique" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="cout_logistique" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_Double" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="fichier_source" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="80" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="maj_le" nullable="true" pattern="&quot;yyyy-MM-dd HH:mm:ss&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
     </metadata>
@@ -449,7 +449,7 @@
       <column comment="" key="true" length="-1" name="trimestre" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="date_debut" nullable="true" pattern="&quot;yyyy-M-d&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="date_fin" nullable="true" pattern="&quot;yyyy-M-d&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="-1" name="cout_logistique" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="cout_logistique" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_Double" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="fichier_source" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="80" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="maj_le" nullable="true" pattern="&quot;yyyy-MM-dd HH:mm:ss&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
     </metadata>
@@ -517,7 +517,7 @@
       <column comment="" key="true" length="-1" name="trimestre" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="date_debut" nullable="true" pattern="&quot;yyyy-M-d&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="date_fin" nullable="true" pattern="&quot;yyyy-M-d&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="-1" name="cout_logistique" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="cout_logistique" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_Double" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="fichier_source" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="80" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="maj_le" nullable="true" pattern="&quot;yyyy-MM-dd HH:mm:ss&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
     </metadata>
@@ -581,7 +581,7 @@
       <column comment="" key="true" length="-1" name="trimestre" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="date_debut" nullable="true" pattern="&quot;yyyy-M-d&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="date_fin" nullable="true" pattern="&quot;yyyy-M-d&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
-      <column comment="" key="false" length="-1" name="cout_logistique" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_String" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="cout_logistique" nullable="true" pattern="&quot;dd-MM-yyyy&quot;" precision="-1" sourceType="" type="id_Double" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="fichier_source" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="80" usefulColumn="true"/>
       <column comment="" key="false" length="-1" name="maj_le" nullable="true" pattern="&quot;yyyy-MM-dd HH:mm:ss&quot;" precision="-1" sourceType="" type="id_Date" originalLength="-1" usefulColumn="true"/>
     </metadata>
